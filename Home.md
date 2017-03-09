@@ -1,1 +1,0 @@
-/Users/administrator/Desktop/Untitled.gif
